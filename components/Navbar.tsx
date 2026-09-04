@@ -3,7 +3,7 @@ export default function Navbar() {
     <nav className="nav" aria-label="Main navigation">
       <div className="container nav-inner">
         <a href="#" className="logo" aria-label="Vasu Rupolia home">
-          VR<span>.</span>
+          Vasu Rupolia<span>.</span>
         </a>
 
         <div className="nav-links">
