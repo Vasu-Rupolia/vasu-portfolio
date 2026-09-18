@@ -37,6 +37,6 @@ export const projects: Project[] = [
       "MongoDB",
       "REST API",
     ],
-    href: "#",
+    href: "https://skillbarter.codevocab.com",
   },
 ];
