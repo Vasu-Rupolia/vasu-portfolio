@@ -39,6 +39,7 @@ export default function ProjectCard({
 
       <a
         href={project.href}
+        target="_blank"
         className="project-link"
         aria-label={`Explore ${project.title}`}
       >
