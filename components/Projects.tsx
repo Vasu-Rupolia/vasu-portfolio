@@ -21,7 +21,7 @@ export default function Projects() {
           <p>
             Rather than filling this portfolio with dozens of small
             projects, these are the two products I want to put front
-            and center.
+            and center. <strong>Both are in development stage!</strong>
           </p>
         </div>
 
