@@ -8,21 +8,35 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  // {
+  //   number: "01",
+  //   title: "Quantora",
+  //   type: "AI Trading Platform",
+  //   description:
+  //     "A full-stack trading platform built with microservices, real-time market data and AI-powered market intelligence.",
+  //   tags: [
+  //     "React",
+  //     "Node.js",
+  //     "TypeScript",
+  //     "MySQL",
+  //     "Microservices",
+  //     "AI",
+  //   ],
+  //   href: "#",
+  // },
   {
     number: "01",
-    title: "Quantora",
-    type: "AI Trading Platform",
+    title: "Bizflow",
+    type: "POS",
     description:
-      "A full-stack trading platform built with microservices, real-time market data and AI-powered market intelligence.",
+      "A full-stack POS system built with laravel, React JS, and MySQL.",
     tags: [
       "React",
-      "Node.js",
+      "Laravel",
       "TypeScript",
       "MySQL",
-      "Microservices",
-      "AI",
     ],
-    href: "#",
+    href: "https://pos.vasurupolia.in",
   },
   {
     number: "02",
