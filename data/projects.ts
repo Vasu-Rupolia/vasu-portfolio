@@ -26,8 +26,8 @@ export const projects: Project[] = [
   // },
   {
     number: "01",
-    title: "Bizflow",
-    type: "POS",
+    title: "VNK Lifestyle",
+    type: "Point of Sale Sytem",
     description:
       "A full-stack POS system built with laravel, React JS, and MySQL.",
     tags: [
@@ -40,17 +40,16 @@ export const projects: Project[] = [
   },
   {
     number: "02",
-    title: "SkillBarter",
-    type: "Skill Exchange Platform",
+    title: "InvoiceCraft",
+    type: "Invoicing and quotation management platform",
     description:
-      "A platform where people can exchange skills, connect with others and learn through meaningful skill-for-skill connections.",
+      "An invoice and quotation management application with multi-business support.",
     tags: [
       "React",
-      "Node.js",
-      "Express",
-      "MongoDB",
+      "Laravel",
+      "MySQL",
       "REST API",
     ],
-    href: "https://skillbarter.codevocab.com",
+    href: "https://invoicecraft.vasurupolia.in",
   },
 ];
