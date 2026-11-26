@@ -63,12 +63,12 @@ export default function Hero() {
 
               <div className="available">
                 <span className="status-dot" />
-                Building
+                Available
               </div>
             </div>
           </div>
 
-          <div className="floating-badge badge-top">
+          {/* <div className="floating-badge badge-top">
             <span>⚡</span>
             Full Stack
           </div>
@@ -76,7 +76,7 @@ export default function Hero() {
           <div className="floating-badge badge-bottom">
             <span>⌘</span>
             Problem Solver
-          </div>
+          </div> */}
         </div>
       </div>
 
